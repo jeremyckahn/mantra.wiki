@@ -4,4 +4,5 @@
 * Timeline range constraints
 * Onion skin range constraints
 * Context click menu:
-  * Delete
+  * Delete property
+* Reset keyframes
