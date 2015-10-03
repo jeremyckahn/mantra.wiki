@@ -1,0 +1,1 @@
+* Be able to drag objects to given positions to create keyframes
